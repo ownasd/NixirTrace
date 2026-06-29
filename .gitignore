@@ -1,0 +1,9 @@
+[Oo]bj/
+[Bb]in/
+Output/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.pdb

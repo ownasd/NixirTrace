@@ -1,0 +1,10 @@
+<Window x:Class="Nixirtrace.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Nixirtrace" Height="600" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#121212">
+    <Grid>
+        <ContentControl x:Name="MainContent"/>
+    </Grid>
+</Window>
